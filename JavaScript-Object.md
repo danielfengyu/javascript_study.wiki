@@ -25,13 +25,12 @@ ECMAScript是弱类型的语言，并不代表它没有类型，在标准规范�
 Reference是用来解释delete、typeof、this这样的操作符，并且包含一个基对象和一个属性名称；List描述的是参数列表的行为（在new表达式和函数调用的时候）；Completion是用来解释行为break、continue、return和throw语句的。
 ## 对象
 对象是一个包含key-value对的无序集合，对象的key值被称为属性，属性是原始值和其他对象的容器。如果属性的值是函数我们称它为方法 。ES中的对象是完全动态的。这意味着，在程序执行的时候我们可以任意地添加，修改或删除对象的属性。
-`var obj = {
-    attr1:10,
-}
-//修改
-obj.attr1 = 100;
-//增加
-obj.attr2 = 20;
-//删除
-delete obj.attr2;
-`
+`var obj = {`
+    `attr1:10,`
+`}`
+`//修改`
+`obj.attr1 = 100;`
+`//增加`
+`obj.attr2 = 20;`
+`//删除`
+`delete obj.attr2;`
