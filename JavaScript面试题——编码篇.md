@@ -3,10 +3,10 @@
 
  `function findMax(arr){`
 
-    `var max = arr[0];`
-    `for(var i = 1, len = arr.length; i < len; i++){`
-        `max = Math.max(max,arr[i]);`
-    `}`
-    `console.log	(max);`
+    var max = arr[0];
+    for(var i = 1, len = arr.length; i < len; i++){
+        max = Math.max(max,arr[i]);
+    }
+    console.log	(max);
 
  `}`
