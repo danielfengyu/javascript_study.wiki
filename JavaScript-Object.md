@@ -35,3 +35,13 @@ Reference是用来解释delete、typeof、this这样的操作符，并且包含�
 `obj.attr2 = 20;`
 `//删除`
 `delete obj.attr2;`
+
+静态对象不能扩展新的属性，并且他的属性也不能被删除或修改，可以通过Object.freeze(o)获得这样的对象。在ES5规范里，也使用Object.preventExtensions(o)方法防止扩展，或者使用Object.defineProperty(o)方法来定义属性。
+
+## 内置对象、原生对象及宿主对象
+原生对象:ECMAScript实现的对象都是原生对象。
+内置对象：原生对象的一个子集，是在程序开始之前内置到ECMAScript里的。
+宿主对象：由宿主环境提供的对象，如浏览器提供的window对象。
+
+## 对象取值
+a.pro和a['pro']没有区别，所以a['length']实际上是取a的长度。
