@@ -64,3 +64,12 @@
     `};`
     `return _add;`
 `}`
+
+`var add = function (num) {`
+    `var fn= function(args) {`
+        `num+=args;`
+        `return fn;`
+    `}`
+    `fn.toString = fn.valueOf = function() { return num; };`
+    `return fn;`
+`}`
