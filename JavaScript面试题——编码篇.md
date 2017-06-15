@@ -18,3 +18,26 @@
     `});`
     `return funcs;`
 `}`
+
+//利用JavaScript打印出Fibonacci数（不使用全局变量）
+
+`function fabnaci(n){`//递归
+    `if( n <= 2){`
+        `return 1;`
+    `}`
+    `return  fabnaci(n-1) + fabnaci(n-2) ;`
+`}`
+
+
+function fibonaci(n){//递推法
+    if(n <= 2){
+        return 1;
+    }
+    var n1 = 1 , n2 = 1, sn;
+    for(var i = 0; i < n-2; i++){
+        sn = n1 + n2;
+        n1 = n2;
+        n2 = sn
+    }
+    return sn;
+}
