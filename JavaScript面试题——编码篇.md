@@ -41,3 +41,26 @@
     `}`
     `return sn;`
 `}`
+
+//实现如下语法的功能：var a = (5).plus(3).minus(6); //2
+
+`Number.prototype.plus = function(a){`
+    `return this + a;`
+`}`
+
+`Number.prototype.minus = function(a){`
+    `return this - a;`
+`}`
+
+//实现如下语法的功能：var a = add(2)(3)(4); //9
+
+`function add(num) { `
+    `function _add(args) {`
+       `num += args;`
+       `return arguments.callee;`
+    `}`
+`_   add.valueOf = function () {`
+       `return num;`
+    `};`
+    `return _add;`
+`}`
