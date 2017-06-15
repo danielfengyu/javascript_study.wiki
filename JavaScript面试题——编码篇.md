@@ -8,3 +8,13 @@
      `}`
      `console.log	(max);`
   `}`
+
+//转化一个数字数组为function数组（每个function都弹出相应的数字）
+
+`function arr2FunArr(arr){`
+    `var funcs = [];`
+    `arr.forEach(function(data,index){`
+        `funcs[index] = function(){alert(data)};`
+    `});`
+    `return funcs;`
+`}`
