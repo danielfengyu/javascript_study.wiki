@@ -29,15 +29,15 @@
 `}`
 
 
-function fibonaci(n){//递推法
-    if(n <= 2){
-        return 1;
-    }
-    var n1 = 1 , n2 = 1, sn;
-    for(var i = 0; i < n-2; i++){
-        sn = n1 + n2;
-        n1 = n2;
-        n2 = sn
-    }
-    return sn;
-}
+`function fibonaci(n){//递推法`
+    `if(n <= 2){`
+        `return 1;`
+    `}`
+    `var n1 = 1 , n2 = 1, sn;`
+    `for(var i = 0; i < n-2; i++){`
+        `sn = n1 + n2;`
+        `n1 = n2;`
+        `n2 = sn`
+    `}`
+    `return sn;`
+`}`
